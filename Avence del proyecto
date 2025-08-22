@@ -1,0 +1,53 @@
+Inicio 
+// Difine un afuncion para validad la entrada del usuario 
+Funcion validar_nota (nota): 
+// Eliminar espacios en blanco al inicio y final de la entrada 
+nota_limpia = 
+nota.eliminar _espacio ()
+
+// verificar si la nota esta vacia
+Si longitud(nota_limpia) es
+igual a 0:
+Mostrar "Error: la nota no puede estar vacia" 
+SI longitud(nota_limpia) es 
+igual a 0: 
+Mostrar "Error: la nota no puede estar vacia" 
+Devolver Falso 
+
+// verificar si la nota es un valor numerio 
+SI nota_liampia NO ES un numero: 
+Mostrar "Error: La nota debe ser un valor numerico "
+Devolver Falso 
+// si pasa todas las validaciones, es etrada valida, 
+Devolver Verdadero 
+// Define la funcion princiapal para obtner una nota valida.
+Funcion obtener_nota_valida(): 
+// Inica un bucle infinito para pedir la nota hasta que sea valida 
+Repetir: 
+// Pide al usuario que ingrese una nota. 
+entrada_usuario = Pedir "por favor, ingrese una nota"
+
+// Llama a la funcion de validacion 
+SI 
+Validar_nota(entrda_usuario) Es 
+verdadero:
+// si la nota es valida, sale del bucle
+Salir del bucle 
+Sino: 
+// si no es valida, el bucle continuara 
+Continuara 
+
+// Convierte la nota de texto a un numero y la devuelve 
+Devolver convertir_a_flotante(en trada_usuario) 
+
+// Programa principal 
+Mostrar "programa de validacion de notas" 
+// Llama a la funcion para obtner una nota valida
+nota_final = obtener_nota_valida()
+
+// Muestra la nota valida obtenida 
+Mostrar "la nota ingresada es:" , 
+nota_final 
+FIN 
+
+
